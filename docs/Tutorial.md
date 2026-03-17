@@ -72,9 +72,9 @@ Antes de iniciar, certifique-se de ter instalado e configurado:
 
 5. Clique em **Finish** e aguarde o projeto ser criado e o Gradle sincronizar
 ![Print 1 - Configuração do projeto](assets/1.png)
-> Captura da tela de configuração do projeto com os campos preenchidos conforme a tabela acima, antes de clicar em Finish.
+
 ![Print 2 - Configuração do projeto](assets/2.png)
-> Captura da IDE após a criação, mostrando a estrutura de pastas do projeto na aba **Project** (à esquerda) e o arquivo `MainActivity.kt` aberto.
+
 
 ---
 
