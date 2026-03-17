@@ -53,8 +53,6 @@ Antes de iniciar, certifique-se de ter instalado e configurado:
 | Android SDK | API 24 (Android 7.0) ou superior |
 | Kotlin | 1.9+ (configurado automaticamente pelo Android Studio) |
 
-> **📸 Print 1 — Sugerido:** Captura da tela inicial do Android Studio mostrando a versão instalada (Help > About).
-
 ---
 
 ## 3. Criando o projeto no Android Studio
@@ -73,10 +71,10 @@ Antes de iniciar, certifique-se de ter instalado e configurado:
 | Minimum SDK | **API 24 ("Nougat")** |
 
 5. Clique em **Finish** e aguarde o projeto ser criado e o Gradle sincronizar
-
-> **📸 Print 2 — Obrigatório:** Captura da tela de configuração do projeto com os campos preenchidos conforme a tabela acima, antes de clicar em Finish.
-
-> **📸 Print 3 — Obrigatório:** Captura da IDE após a criação, mostrando a estrutura de pastas do projeto na aba **Project** (à esquerda) e o arquivo `MainActivity.kt` aberto.
+![Print 1 - Configuração do projeto](assets/1.png)
+> Captura da tela de configuração do projeto com os campos preenchidos conforme a tabela acima, antes de clicar em Finish.
+![Print 2 - Configuração do projeto](assets/2.png)
+> Captura da IDE após a criação, mostrando a estrutura de pastas do projeto na aba **Project** (à esquerda) e o arquivo `MainActivity.kt` aberto.
 
 ---
 
