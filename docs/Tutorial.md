@@ -71,9 +71,9 @@ Antes de iniciar, certifique-se de ter instalado e configurado:
 | Minimum SDK | **API 24 ("Nougat")** |
 
 5. Clique em **Finish** e aguarde o projeto ser criado e o Gradle sincronizar
-![Print 1 - Configuração do projeto](assets/1.png)
 
-![Print 2 - Configuração do projeto](assets/2.png)
+<img src="assets/1.png" width="700"/>
+<img src="assets/2.png" width="700"/>
 
 
 ---
