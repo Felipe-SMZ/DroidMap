@@ -190,7 +190,7 @@ class MainActivity : AppCompatActivity() {
 }
 ```
 
-<img src="assets/6.png" width="700"/>
+<img src="assets/6.png" height="700"/>
 
 ---
 
