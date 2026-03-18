@@ -95,9 +95,9 @@ dependencies {
 
 3. Após editar, clique no botão **Sync Now** que aparece no banner amarelo no topo do editor
 
-> **📸 Print 4 — Obrigatório:** Captura do arquivo `build.gradle` aberto no editor com a linha da dependência OSMDroid adicionada e o banner **"Gradle files have changed"** com o botão **Sync Now** visível no topo.
+<img src="assets/3.png" width="700"/>
+<img src="assets/4.png" width="700"/>
 
-> **📸 Print 5 — Obrigatório:** Captura após a sincronização concluída com sucesso, mostrando a mensagem **"Gradle sync finished"** na barra inferior do Android Studio.
 
 ---
 
@@ -128,7 +128,7 @@ O aplicativo precisa declarar as permissões que utilizará. Abra o arquivo `And
 </manifest>
 ```
 
-> **📸 Print 6 — Obrigatório:** Captura do arquivo `AndroidManifest.xml` aberto no editor com as quatro permissões visíveis antes da tag `<application>`.
+<img src="assets/5.png" width="700"/>
 
 ---
 
@@ -190,7 +190,7 @@ class MainActivity : AppCompatActivity() {
 }
 ```
 
-> **📸 Print 7 — Obrigatório:** Captura do app rodando no emulador ou dispositivo exibindo o **diálogo de solicitação de permissão de localização** ("Allow DroidMap to access this device's location?").
+<img src="assets/6.png" width="700"/>
 
 ---
 
